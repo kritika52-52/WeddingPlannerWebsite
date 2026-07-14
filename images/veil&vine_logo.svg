@@ -1,0 +1,77 @@
+<svg width="560" height="320" viewBox="0 0 560 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C97B8B"/>
+      <stop offset="50%" stop-color="#B85C73"/>
+      <stop offset="100%" stop-color="#C97B8B"/>
+    </linearGradient>
+    <linearGradient id="blushGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8AFC0"/>
+      <stop offset="100%" stop-color="#D98FA4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- transparent background so it sits nicely on pink site -->
+
+  <!-- ===== Left floral spray ===== -->
+  <g>
+    <path d="M 95 150 Q 75 140, 60 150 Q 75 158, 95 150" fill="url(#blushGrad)"/>
+    <path d="M 95 150 Q 110 130, 105 110" stroke="url(#roseGrad)" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <!-- small rose -->
+    <g transform="translate(105,108)">
+      <circle r="9" fill="url(#blushGrad)"/>
+      <circle r="5.5" fill="#F3D2DC"/>
+      <circle r="2.5" fill="url(#roseGrad)"/>
+    </g>
+    <!-- leaves -->
+    <ellipse cx="78" cy="128" rx="9" ry="4" fill="#C97B8B" opacity="0.55" transform="rotate(-35 78 128)"/>
+    <ellipse cx="68" cy="148" rx="8" ry="3.5" fill="#C97B8B" opacity="0.55" transform="rotate(10 68 148)"/>
+    <ellipse cx="85" cy="165" rx="8" ry="3.5" fill="#C97B8B" opacity="0.45" transform="rotate(55 85 165)"/>
+    <path d="M 95 150 Q 80 165, 82 185" stroke="url(#roseGrad)" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <!-- tiny bud -->
+    <circle cx="82" cy="187" r="4" fill="url(#blushGrad)"/>
+  </g>
+
+  <!-- ===== Right floral spray (mirrored) ===== -->
+  <g>
+    <path d="M 465 150 Q 485 140, 500 150 Q 485 158, 465 150" fill="url(#blushGrad)"/>
+    <path d="M 465 150 Q 450 130, 455 110" stroke="url(#roseGrad)" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <g transform="translate(455,108)">
+      <circle r="9" fill="url(#blushGrad)"/>
+      <circle r="5.5" fill="#F3D2DC"/>
+      <circle r="2.5" fill="url(#roseGrad)"/>
+    </g>
+    <ellipse cx="482" cy="128" rx="9" ry="4" fill="#C97B8B" opacity="0.55" transform="rotate(35 482 128)"/>
+    <ellipse cx="492" cy="148" rx="8" ry="3.5" fill="#C97B8B" opacity="0.55" transform="rotate(-10 492 148)"/>
+    <ellipse cx="475" cy="165" rx="8" ry="3.5" fill="#C97B8B" opacity="0.45" transform="rotate(-55 475 165)"/>
+    <path d="M 465 150 Q 480 165, 478 185" stroke="url(#roseGrad)" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <circle cx="478" cy="187" r="4" fill="url(#blushGrad)"/>
+  </g>
+
+  <!-- Top center flourish -->
+  <g opacity="0.9">
+    <path d="M 250 78 Q 280 60, 310 78" stroke="url(#roseGrad)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    <circle cx="280" cy="68" r="2.5" fill="url(#roseGrad)"/>
+    <ellipse cx="260" cy="76" rx="5" ry="2.2" fill="#C97B8B" opacity="0.5" transform="rotate(-20 260 76)"/>
+    <ellipse cx="300" cy="76" rx="5" ry="2.2" fill="#C97B8B" opacity="0.5" transform="rotate(20 300 76)"/>
+  </g>
+
+  <!-- Brand wordmark -->
+  <text x="280" y="168" font-family="'Playfair Display', Georgia, serif" font-size="52" fill="#8C4E5E" text-anchor="middle" letter-spacing="2">
+    Veil <tspan fill="url(#roseGrad)" font-style="italic" font-size="44">&amp;</tspan> Vine
+  </text>
+
+  <!-- Divider with center bloom -->
+  <line x1="175" y1="198" x2="240" y2="198" stroke="url(#roseGrad)" stroke-width="0.8"/>
+  <g transform="translate(280,198)">
+    <circle r="4" fill="url(#blushGrad)"/>
+    <circle r="2" fill="url(#roseGrad)"/>
+  </g>
+  <line x1="320" y1="198" x2="385" y2="198" stroke="url(#roseGrad)" stroke-width="0.8"/>
+
+  <!-- Tagline -->
+  <text x="280" y="226" font-family="'Cormorant Garamond', Georgia, serif" font-size="14" fill="#A6707F" text-anchor="middle" letter-spacing="5">
+    WEDDING &amp; EVENT PLANNING
+  </text>
+
+</svg>

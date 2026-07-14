@@ -1,0 +1,856 @@
+*{
+
+  
+  	font-family: "Playfair", serif;
+  
+}
+
+
+body{
+	margin:0;
+	padding:0;
+	background:url(../images/p4.jpg)repeat left top rgb(242, 206, 230) ;
+background-size:8%;
+background-blend-mode:multiply;
+}
+.topbar{
+	background:rgba(33, 0, 32, 0.9);
+height:50px;
+line-height:50px;
+}
+.wrapper{
+	
+	width:1320px;
+	margin:0 auto;
+}
+.tl{
+	float:left;
+	width:40%;
+}
+.tr{
+	float:right;
+	width:20%;
+}
+.tl ul{
+	margin:0;
+	padding:0;
+}
+ul{
+	margin:0;
+	padding:0;
+}
+li{
+	list-style:none;
+}
+a{
+	text-decoration:none;
+}
+.tl ul li{
+	float:left;
+	margin-right:20px;
+}
+.tl ul li a{
+	color:#fff;
+	font-weight:bold;
+	font-size:15px;
+}
+.tr ul li{
+	float:left;
+	margin-right:7px;
+	margin-top:5px;
+}
+.tr ul li a i{
+	color:#fff;
+	font-size:24px;
+}
+.c{
+	clear:both;
+}
+.header{
+	background:rgba(255,255,255,0.7);
+	padding:8px 0;
+}
+.logo{
+	float:left;
+	width:25%;
+	
+}
+	.logo img {
+  width: 180px;                 
+  height: auto;                 
+  display: inline-block;
+}
+
+nav{
+	float:right;
+	width:70%;
+	margin-top:10px;
+}
+nav ul li{
+	float:left;
+	margin-right:15px;
+}
+nav ul li a{
+	color:#28062d;
+	font-size:18px;
+	font-weight:bold;
+	display:block;
+	font-family: "Edu NSW ACT Cursive", cursive;
+	padding:10px 10px;
+	transition: all 0.5s ease-in;
+}
+nav ul li a:hover{
+	background:#28062d;
+	color:#fff;
+}
+.banner img{
+	width:100%;
+	height:550px;
+}
+
+
+.banner .wrapper{
+	position:relative;
+}
+.bcon{
+	position:absolute;
+	left:0;
+	top:-500px;
+	width:500px;
+	background:#fceeed85;
+	padding:20px;
+}
+.bcon h2{
+	
+	color:rgba(33, 0, 32, 0.9);
+	font-size:40px;
+	font-weight:bold;
+	margin-bottom:10px;
+	font-family: "Playfair", serif;
+	margin:20px 0;
+	letter-spacing:2px;
+}
+.bcon span{
+	color:#d4af37;
+     font-family: "Great Vibes", cursive;
+	 margin-top: 10px;
+	 font-size: 47px;
+	 font-weight:normal;
+	
+}
+.bcon .subtitle{
+	font-family: "Roboto", sans-serif;
+	color:rgba(33, 0, 32, 0.9);
+	letter-spacing:2px;
+	font-size:14px;
+}
+	
+
+.bcon p{
+	color:rgba(33, 0, 32, 0.9);
+	font-size:18px;
+	text-align:justify;
+	line-height:145%;
+	margin-bottom:20px;
+	font-family: "Roboto", sans-serif;
+	
+}
+.bcon a{
+	background:#28062d;
+width:250px;
+height:40px;
+line-height:40px;
+border:3px solid #68476dbf;
+border-radius:15px;
+box-shadow:0 0 10px #fff inset;
+display:block;
+text-decoration:none;
+text-align:center;
+margin:10px;
+transition: transform 700ms ease-in-out;
+color:#fff;
+font-size:18px;
+font-family: "Roboto", sans-serif;
+padding:0px 10px;
+font-weight:bold;
+	
+	
+}
+.bcon a:hover{
+	background:#28062d;
+	border:3px solid #68476dbf;
+}
+/* Section headings used across the page (Features, Services, Venues, Gallery, Partners) */
+.section-title {
+    text-align: center;
+    margin: 0 0 45px 0;
+    width: 100%;
+    clear: both;
+    display: block;
+}
+
+.section-title h3 {
+    font-family: "Playfair", serif;
+    color: #a64d79;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+}
+
+.section-title h2 {
+	font-family: "Edu NSW ACT Cursive", cursive;
+    color: #28062d;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.section-title .accent-line {
+    width: 60px;
+    height: 3px;
+    background-color: #a64d79;
+    margin: 15px auto 0 auto;
+}
+
+/* Variant for sections with a dark / image background */
+.section-title--dark h3 {
+    color: #f7c5cc;
+}
+
+.section-title--dark h2 {
+    color: #fff;
+}
+
+.section-title--dark .accent-line {
+    background-color: #f7c5cc;
+}
+
+/* Small eyebrow label used above the Welcome heading */
+.eyebrow {
+    font-family: "Roboto", sans-serif;
+    color: #a64d79;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+}
+.features {
+  padding: 90px 0 70px;
+ background: rgba(255, 255, 255, 0.7); 
+} 
+
+.f {
+  box-sizing: border-box;
+  float: left;
+  width: 30%;
+  margin-right: 52px;
+  background: rgba(33, 0, 32, 0.9); 
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.7) inset,
+              0 4px 10px rgba(0,0,0,0.1);
+  padding: 30px;
+  text-align: center;
+  border-radius: 22px; 
+}
+
+.f:nth-child(4) {
+  margin-right: 0;
+}
+
+.f img {
+  width: 280px;
+  height: 180px;
+  border-radius: 5%;
+  border: 2px solid rgb(229 145 200);
+  border-radius:22px;
+  padding: 5px;
+  margin: 0 auto;
+  display: block;
+  margin-top: -65px;
+  background: rgb(220 185 208);
+
+}
+
+
+.f h2 {
+  color: #fff;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  font-family: 'Playfair Display', serif; 
+}
+
+.f p {
+  color: #fdfdfd;
+  font-size: 15px;
+  text-align: center;
+  line-height: 150%;
+  font-family: 'Playfair Display', serif; 
+  
+}
+
+.f a {
+  background: #fff;
+  width: 130px;
+  height: 42px;
+  line-height: 42px;
+  border: 2px solid #f5f5f5;
+  border-radius: 15px;
+  display: block;
+  text-decoration: none;
+  color: #a64d79; 
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  margin: 15px auto;
+  transition: all 0.4s ease;
+}
+
+.f a:hover {
+  background: #f7c5cc; 
+  border: 2px solid #fff;
+  transform: scale(1.05);
+}
+
+.features .wrapper {
+  position: relative;
+
+}
+
+.f1 {
+  position: absolute;
+  right: -99px;
+  top: 27px;
+}
+
+.f1 img {
+  width: 100px;
+  height: auto;
+}
+
+.f2 {
+  position: absolute;
+  left: -113px;
+  top: -113px;
+}
+
+.f2 img {
+  width: 140px;
+  height: auto;
+}
+.b1{
+	position: absolute;
+    right: -101px;
+    bottom: 0;
+}
+.b1 img{
+	width:200px;
+	height:auto;
+}
+.welcome{
+	background:url(../images/h5.jpg) no-repeat left top rgba(231, 226, 229,0.7);
+background-size:cover;
+background-blend-mode:multiply;
+background-attachment:fixed;
+padding:70px 0;
+	
+}
+.wl{
+	float:left;
+	width:40%;
+}
+.wr{
+	float:right;
+	width:55%;
+}
+.wl img{
+	height: auto;
+    padding: 5px;
+    background: #fff;
+}
+.o2{
+	width: 200px;
+    position: relative;
+    left: -32px;
+    top: -51px;
+}
+.o{
+	width: 300px;
+    position: relative;
+    top: 60px;
+}
+.o1{
+	
+	width: 200px;
+    position: relative;
+    left: -76px;
+    top: -30px;
+}
+.wr h1{
+	color:#a64d79;
+	font-size:40px;
+	font-weight:bold;
+	margin-bottom:20px;
+	
+}
+.wr p{
+	color:#fff;
+	font-size:17px;
+	text-align:justify;
+}
+.wr a {
+ background: #fff;
+ color: #a64d79;
+width:120px;
+height:40px;
+line-height:40px;
+border: 2px solid #f5f5f5;
+border-radius:15px;
+box-shadow:0 0 10px #fff inset;
+display:block;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+text-align:center;
+padding:0 10px;
+margin:10px;
+transition: transform 700ms ease-in-out;
+	
+}
+.wr a:hover{
+	
+	background: #f7c5cc; 
+  border: 2px solid #fff;
+}
+.welcome .wrapper{
+	position:relative;
+	
+}
+
+.w1{
+	position:absolute;
+	right:40px;
+	bottom:-38px;
+}
+.w1 img{
+	width:250px;
+	height:auto;
+}
+.services {
+	background: rgba(255, 255, 255, 0.7);
+	padding: 40px 0;
+}
+
+/* New grid container using flexbox */
+.services-grid {
+	display: flex;
+	justify-content: space-between; /* This creates perfectly equal spaces between items */
+	gap: 20px; /* Adjust this to change the space size between boxes */
+}
+
+.services figure {
+	width: 23%; /* Keeps the width scalable */
+	margin: 0;   /* Removes the messy floats and margins */
+}
+
+.services figure img {
+	width: 100%;
+	height: 300px;
+	object-fit: cover; /* Prevents images from stretching distortively */
+}
+
+.services [class^="imghvr-"] figcaption, 
+.services [class*="imghvr-"] figcaption {
+	background: #28062d !important;
+}
+
+.services [class^="imghvr-"], 
+.services [class*=" imghvr-"] {
+	background: #f7c5cc !important;
+}
+
+.wedding-venue{
+	background:url(../images/img1-1.jpg) repeat left top rgba(0, 0, 0,0.6);
+background-size:contain;
+background-blend-mode:multiply;
+background-attachment:fixed;
+padding:70px 0;
+}
+.v{
+	float:left;
+	width:31%;
+	margin-left:10px;
+	margin-right:1px;
+	background:#fff;
+	padding:10px;
+	box-shadow:0 0 5px #000 inset;
+}
+.v:nth-child(3){
+	margin-right:0;
+}
+.v img{
+	width:100%;
+	
+	height:200px;
+}
+.v h2{
+	color:#28062d;
+	font-size:24px;
+	font-weight:bold;
+	margin:10px 0;
+}
+.v p{
+	color:#111;
+	font-size:18px;
+	text-align:justify;
+}
+.v a{background:#28062d;
+width:120px;
+height:40px;
+line-height:40px;
+border:3px solid #f5f5f5;
+border-radius:15px;
+box-shadow:0 0 10px #fff inset;
+display:block;
+text-decoration:none;
+
+color:#fff;
+font-size:18px;
+font-weight:bold;
+text-align:center;
+padding:0 10px;
+margin:10px;
+transition: transform 700ms ease-in-out;
+	
+}
+.v a:hover{
+	
+	background:#a64d79; 
+	border:2px solid #f5f5f5;
+}
+.v .hvr-sweep-to-right:before{
+	background:#a64d79; 
+	border-radius:15px;
+}
+.gallery{
+	
+	background:rgba(255,255,255,0.7);
+	padding:70px 0;
+}
+.g a{
+	float:left;
+	margin-right:15px;
+	width:15%;
+	display:block;
+}
+.g img{
+	width:97%;
+	background:linear-gradient(270deg,rgba(40, 6, 45, 1) 0%, rgba(166, 77, 121, 1) 47%, rgba(40, 6, 45, 1) 100%);/*#a64d79;*/ 
+	padding:5px;
+	height:150px;
+}
+
+.brand{
+	background:linear-gradient(270deg,rgba(40, 6, 45, 1) 0%, rgba(166, 77, 121, 1) 47%, rgba(40, 6, 45, 1) 100%);
+	padding:50px 0 30px;
+}
+.brand img{
+	
+	
+}
+.footer{
+	background:url(../images/offer.jpg) no-repeat left top rgba(0, 0, 0,0.8);
+background-size:cover;
+background-blend-mode:multiply;
+padding:20px 0;
+background-attachment:fixed;
+}
+.foot{
+	float:left;
+	width:22%;
+	margin-right:20px;
+}
+.foot:nth-child(4){
+	margin-right:0px;
+}
+.foot h3{
+	color:#a64d79; 
+	font-size:24px;
+	font-weight:bold;
+	margin-bottom:20px;
+	
+}
+.foot p{
+	color:#fff;
+	font-size:15px;
+	text-align:justify;
+}
+.foot ul li{
+	margin-bottom:10px;
+	color:#fff;
+	font-size:18px;
+}
+.foot ul li a{
+	color:#fff;
+	font-size:15px;
+	
+}
+.copy{
+	background:#000;
+	height:30px;
+	line-height:30px;
+	
+}
+.copy p{
+	color:#fff;
+	font-size:12px;
+	text-align:center;
+	margin:0;
+}
+.footer {
+	position:relative;
+	z-index:-9;
+}
+.footer .foot{
+	position:relative;
+	z-index:99!important;
+	
+}
+
+@media screen and (min-width: 768px) and (max-width: 990px) {
+
+
+	.wrapper {
+    width: 760px;
+    margin: 0 auto;
+}
+
+.tl {
+    
+    width: 75%;
+}
+nav {
+  
+    width: 82%;
+   
+}
+.logo {
+    
+    width: 18%;
+}
+.logo img{
+	width:120px;
+}
+nav ul li {
+   
+    margin-right: 10px;
+}
+nav ul li a {
+    padding:10px 5px;
+    font-size: 14px;
+}
+.bx-wrapper img {
+    height: 400px!important;
+   
+}
+.bcon {
+  
+    top: -380px;
+}
+.f {
+  
+    width: 24%;
+    margin-right: 15px;
+}
+.f img{
+	width: 170px;
+    height: 150px;
+}
+.o1 {
+   
+    left: 120px;
+    top: -283px;
+}
+.o2 {
+    width: 200px;
+    position: relative;
+    left: -32px;
+    top: -309px;
+}
+.services figure {
+   
+    margin-right: 15px;
+}
+.services figure img {
+    width: 100%;
+    height: 200px;
+}
+.v {
+   WIDTH:29%;
+    margin-right: 10px;
+}
+.g a {
+  
+    width: 14%;
+    
+}
+}
+
+@media only screen and (max-width: 767px) {
+		/* Ensure containers fit mobile width */
+body, html {
+  overflow-x: hidden;
+}
+
+.container, .section, .wrapper {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* If using flex or grid */
+* {
+  box-sizing: border-box;
+}
+	
+
+#background-wrap, #container{
+	display:none;
+}
+.tl {
+    float: none;
+    width: 100%;
+    text-align: center;
+}
+.tl ul li{
+	float:none;
+	margin-right:0;
+	text-align:center;
+}
+.topbar {
+   
+    height: auto;
+    line-height: 175%;
+}
+.tr {
+    float: none;
+    width: 100%;
+    margin-left: 70px;
+}
+.logo {
+    float: none;
+    width: 100%;
+    text-align: center;
+}
+nav {
+    float: none;
+    width: 100%;
+    margin-top: 10px;
+    text-align: center;
+}
+nav ul li {
+    float: none;
+    margin-right: 0;
+}
+.bx-wrapper img {
+    height: 250px!important;
+   
+}
+.bcon {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: no-repeat;
+    padding:5%;
+}
+.f {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 75px;
+}
+.f img {
+    width: 230px;
+ }
+.wl,.wr {
+    float: none;
+    width: 100%;
+    text-align: center;
+}
+.o2 {
+        width: 141px;
+        position: absolute;
+        left: 140px;
+        top: 0;
+		 
+    }
+.o1 {
+        width: 149px;
+        position: absolute;
+        left: -26px;
+        top: 187px;
+		
+    }
+	.wr{
+		
+		margin-top:120px;
+	}
+	.wr a{
+	padding: 0 5px;
+	}
+	.w3 img {
+    width: 80px;
+    height: auto;
+}
+.w3 {
+    position: absolute;
+    left: 210px;
+    bottom: -47px;
+}
+.w1 {
+    position: absolute;
+    right: -4px;
+    bottom: -50px;
+}
+.w1 img {
+    width: 100px;
+    height: auto;
+}
+.services figure {
+    width: 100%;
+    float: none;
+    margin-right: 0;
+    margin-bottom: 20px;
+}
+.v{
+    float: none;
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 20px;
+}
+.g a {
+   
+    width: 28%;
+    
+}
+.g img {
+   
+    height: 90px;
+}
+.section-title {
+    margin-bottom: 30px;
+    padding: 0 5%;
+}
+.section-title h2 {
+    font-size: 26px;
+}
+.foot {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+    text-align: center;
+}
+}
